@@ -10,12 +10,12 @@
   "linkedin": "https://www.linkedin.com/in/denizcangueney",
   "website": "https://denizcangueney.de/",
   "availability": {
-    "de": "Verfügbar ab 10/2026 · Studienabschluss voraussichtlich 12/2026",
-    "en": "Available from 10/2026 · degree expected 12/2026"
+    "de": "Verfügbar ab 10/2026 · Studienabschluss voraussichtlich 04/2027",
+    "en": "Available from 10/2026 · degree expected 04/2027"
   },
   "availabilitySidebar": {
-    "de": "10/2026 · Studienabschluss voraussichtlich 12/2026",
-    "en": "10/2026 · degree expected 12/2026"
+    "de": "10/2026 · Studienabschluss voraussichtlich 04/2027",
+    "en": "10/2026 · degree expected 04/2027"
   },
   "limits": {
     "bulletsPerRole": 4,
@@ -432,12 +432,12 @@
       },
       "start": "04/2024",
       "end": {
-        "de": "voraussichtlich 12/2026",
-        "en": "expected 12/2026"
+        "de": "voraussichtlich 04/2027",
+        "en": "expected 04/2027"
       },
       "portfolioMeta": {
-        "de": "Bachelor of Science, Wirtschaftsinformatik · Apr. 2024 – voraussichtlich Dez. 2026",
-        "en": "B.Sc. Business Informatics · Apr 2024 – expected Dec 2026"
+        "de": "Bachelor of Science, Wirtschaftsinformatik · Apr. 2024 – voraussichtlich Apr. 2027",
+        "en": "B.Sc. Business Informatics · Apr 2024 – expected Apr 2027"
       },
       "portfolioText": {
         "de": "Schwerpunkt auf praxisorientierten Wirtschafts- und IT-Prozessen.",
