@@ -263,6 +263,11 @@ ${renderJsonLd(lang)}
             </a>
             <a href="#projects" class="btn ghost">${escapeHtml(t(p.hero.projectsButton, lang))}</a>
           </div>
+          <div class="hero-cv-variants" role="group" aria-labelledby="hero-cv-variants-label">
+            <span id="hero-cv-variants-label">${escapeHtml(t(p.hero.cvVariants, lang))}</span>
+            <a href="${cvDataHref}">${escapeHtml(t(data.profiles.data.name, lang))}</a>
+            <a href="${cvProductHref}">${escapeHtml(t(data.profiles.product.name, lang))}</a>
+          </div>
         </div>
       </div>
     </section>
@@ -350,12 +355,7 @@ ${renderEducation(lang)}
     <div class="container footer-inner">
       <span>© <span id="year"></span> ${escapeHtml(data.name)}</span>
       <span class="footer-note">${escapeHtml(t(p.footer.note, lang))}</span>
-      <span class="footer-cv-links">
-        ${escapeHtml(t(p.footer.cvVariants.label, lang))}:
-        <a href="${cvDataHref}">${escapeHtml(t(p.footer.cvVariants.data, lang))}</a>
-        ·
-        <a href="${cvProductHref}">${escapeHtml(t(p.footer.cvVariants.product, lang))}</a>
-      </span>
+      <a class="footer-cv-link" href="${cvHref}">${escapeHtml(labels.documentTitle)}</a>
     </div>
     <script>
       document.getElementById("year").textContent = new Date().getFullYear();

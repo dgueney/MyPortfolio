@@ -190,20 +190,6 @@ body {
   border: 1px solid var(--border);
 }
 
-.footer-cv-links {
-  font-size: 0.85rem;
-}
-
-.footer-cv-links a {
-  color: var(--muted);
-  text-decoration: none;
-}
-
-.footer-cv-links a:hover {
-  color: var(--accent);
-  text-decoration: underline;
-}
-
 .skip-link {
   position: absolute;
   top: -4rem;
@@ -272,6 +258,27 @@ body {
 .hero-actions .btn {
   min-width: 150px;
   text-align: center;
+}
+
+.hero-cv-variants {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 0.85rem;
+  margin-top: 0.8rem;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.hero-cv-variants a,
+.footer-cv-link {
+  color: var(--text-soft);
+  text-underline-offset: 0.2em;
+}
+
+.hero-cv-variants a:hover,
+.footer-cv-link:hover {
+  color: var(--accent);
 }
 
 /* Buttons */
@@ -608,6 +615,10 @@ a:hover {
 
   .hero-actions .btn {
     width: 100%;
+  }
+
+  .hero-cv-variants span {
+    flex-basis: 100%;
   }
 
   .footer-inner {

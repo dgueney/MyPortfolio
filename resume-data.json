@@ -30,6 +30,7 @@
   "profiles": {
     "full": {
       "suffix": "",
+      "name": { "de": "Allgemein", "en": "General" },
       "headline": {
         "de": "B.Sc.-Student Wirtschaftsinformatik · Data & Business Intelligence",
         "en": "B.Sc. Business Informatics Student · Data & Business Intelligence"
@@ -41,6 +42,7 @@
     },
     "data": {
       "suffix": "-data",
+      "name": "Data & BI",
       "headline": {
         "de": "B.Sc.-Student Wirtschaftsinformatik · Data Analyst / Business Intelligence",
         "en": "B.Sc. Business Informatics Student · Data Analyst / Business Intelligence"
@@ -52,6 +54,7 @@
     },
     "product": {
       "suffix": "-product",
+      "name": "Product & Business Analysis",
       "headline": {
         "de": "B.Sc.-Student Wirtschaftsinformatik · Product / Business Analyst",
         "en": "B.Sc. Business Informatics Student · Product / Business Analyst"
@@ -64,7 +67,8 @@
   },
   "labels": {
     "de": {
-      "documentTitle": "Lebenslauf – Denizcan Güney",
+      "documentTitle": "Lebenslauf",
+      "cvVariant": "Lebenslaufvariante",
       "printButton": "Drucken / als PDF speichern",
       "backToPortfolio": "Zum Portfolio",
       "langSwitch": "EN",
@@ -79,7 +83,8 @@
       "skipLink": "Zum Inhalt springen"
     },
     "en": {
-      "documentTitle": "Résumé – Denizcan Güney",
+      "documentTitle": "Résumé",
+      "cvVariant": "Résumé version",
       "printButton": "Print / Save as PDF",
       "backToPortfolio": "Back to portfolio",
       "langSwitch": "DE",
@@ -674,6 +679,7 @@
         "en": "Business Informatics student at HWR Berlin. I work at the intersection of data, BI and IT-driven processes — with experience in data quality, reporting and data-driven product management."
       },
       "cvButton": { "de": "Lebenslauf ansehen", "en": "View résumé" },
+      "cvVariants": { "de": "Weitere Lebenslaufvarianten", "en": "Other résumé versions" },
       "projectsButton": { "de": "Projekte ansehen", "en": "View projects" }
     },
     "projectsSection": {
@@ -744,11 +750,6 @@
       "note": {
         "de": "Portfolio-Seite für Bewerbungen und Projekte.",
         "en": "Portfolio website for applications and projects."
-      },
-      "cvVariants": {
-        "label": { "de": "Lebenslauf", "en": "Résumé" },
-        "data": { "de": "Data", "en": "Data" },
-        "product": { "de": "Product", "en": "Product" }
       }
     },
     "jobTitle": {

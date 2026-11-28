@@ -147,7 +147,14 @@ function renderDocument(profileKey, lang) {
   const portfolioHref = lang === "de" ? "index.html" : "en.html";
   const otherLang = lang === "de" ? "en" : "de";
   const summary = t(profileConfig.summary, lang);
+  const profileName = t(profileConfig.name, lang) || profileKey;
   const projects = renderProjects(lang, profileKey);
+  const variantLinks = Object.entries(data.profiles)
+    .map(([key, config]) => {
+      const current = key === profileKey ? ' aria-current="page"' : "";
+      return `      <li><a href="${escapeHtml(fileName(config, lang))}"${current}>${escapeHtml(t(config.name, lang) || key)}</a></li>`;
+    })
+    .join("\n");
 
   const projectSection = projects
     ? `
@@ -167,7 +174,7 @@ ${projects}
   <meta name="description" content="${escapeHtml(summary)}" />
   <meta name="author" content="${escapeHtml(data.name)}" />
   <meta name="robots" content="noindex" />
-  <title>${escapeHtml(labels.documentTitle)}</title>
+  <title>${escapeHtml(`${labels.documentTitle} · ${profileName} – ${data.name}`)}</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="cv-styles.css" />
 </head>
@@ -179,6 +186,13 @@ ${projects}
     <a href="${fileName(profileConfig, otherLang)}">${escapeHtml(labels.langSwitch)}</a>
     <button type="button" class="cv-print-btn" onclick="window.print()">${escapeHtml(labels.printButton)}</button>
   </div>
+
+  <nav class="cv-variants no-print" aria-labelledby="cv-variants-label">
+    <span id="cv-variants-label">${escapeHtml(labels.cvVariant)}</span>
+    <ul>
+${variantLinks}
+    </ul>
+  </nav>
 
   <main id="cv-main" class="cv-page">
     <header class="cv-header">

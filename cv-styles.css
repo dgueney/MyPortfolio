@@ -92,6 +92,50 @@ body {
   filter: brightness(1.08);
 }
 
+.cv-variants,
+.cv-variants ul {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+}
+
+.cv-variants {
+  gap: 0.25rem 0.75rem;
+  padding: 0.5rem 1rem;
+  border-bottom: 1px solid var(--cv-border);
+  background: #f8fafc;
+  color: var(--cv-muted);
+  font-size: 0.875rem;
+}
+
+.cv-variants ul {
+  gap: 0.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cv-variants a {
+  display: block;
+  padding: 0.35rem 0.65rem;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  color: var(--cv-accent-strong);
+  text-underline-offset: 0.2em;
+}
+
+.cv-variants a:hover {
+  background: var(--cv-accent-soft);
+}
+
+.cv-variants a[aria-current="page"] {
+  border-color: var(--cv-accent);
+  background: var(--cv-accent-soft);
+  font-weight: 600;
+  text-decoration: none;
+}
+
 .cv-page {
   width: min(210mm, 100% - 2rem);
   margin: 1.25rem auto 2rem;
